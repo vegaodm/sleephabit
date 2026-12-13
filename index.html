@@ -150,6 +150,9 @@
     <p>There is also a Home Screen widget: tapping <em>Start</em> when you get into bed and <em>Stop</em> when
     you wake up records those two times so you do not have to hold them in your head. The app turns them into
     a normal night the next time you open it — same data, same place.</p>
+    <p>If you switch on <em>Suggest wake time from motion</em> in Settings and forget to tap Stop, the next time
+    you open the app SleepHabit can suggest a wake time from your iPhone's motion activity. The suggestion
+    opens the log form for you to check and save; nothing is recorded from motion alone.</p>
     <p>All of that calculation happens on your device. This policy explains what the app stores, what leaves
     the device, and what we do with it — which is nothing, because we never receive your data.</p>
     <p>The app ships in English (United States and United Kingdom), German and French, and Settings lets you
@@ -163,7 +166,9 @@
     <ul>
       <li>No analytics, telemetry, crash reporting or advertising SDKs.</li>
       <li>No advertising identifier (IDFA) and no cross-app or cross-site tracking.</li>
-      <li>No access to HealthKit, location, contacts, photos, microphone or camera.</li>
+      <li>No access to HealthKit, location, contacts, photos, microphone or camera. If you enable the optional
+      wake suggestion, iOS Motion &amp; Fitness activity is read on your device only; no raw accelerometer
+      data is recorded and the app does not wake in the background to collect it.</li>
       <li>No third-party libraries of any kind are bundled with the app.</li>
     </ul>
 
@@ -195,6 +200,11 @@
             <em>Stop</em>. Nothing else: no tag, no energy score, no note. It lives in a small container that
             the app and its own widget share on the same device, and it is replaced by the next night you
             record.</td>
+          </tr>
+          <tr>
+            <td>Motion wake suggestion</td>
+            <td>If enabled, the time of a motion transition after a long still period. Off by default; used
+            only to prefill the log form, and discarded when you save that night.</td>
           </tr>
         </tbody>
       </table>
@@ -304,7 +314,7 @@
     <p>If the app's behaviour changes in a way that affects privacy — for example, if a future version adds
     optional iCloud sync — this page will be updated and the date at the top will change, with material
     changes noted in the app's release notes. Continuing to use the app after an update means the revised
-    policy applies. This version describes SleepHabit 1.0.6.</p>
+    policy applies. This version describes SleepHabit 1.1.</p>
 
     <h2>13. Contact</h2>
     <p>Questions about this policy or the app's data handling:</p>
@@ -330,6 +340,10 @@
     <p>Dazu kommt ein Widget für den Home-Bildschirm: Tippe <em>Start</em>, wenn du ins Bett gehst, und
     <em>Stopp</em>, wenn du aufwachst — beide Zeiten werden festgehalten, du musst sie dir nicht merken. Beim
     nächsten Öffnen macht die App daraus eine normale Nacht: gleiche Daten, gleicher Ort.</p>
+    <p>Wenn du in den Einstellungen <em>Aufwachzeit aus Bewegung vorschlagen</em> aktivierst und vergisst,
+    <em>Stopp</em> zu tippen, kann die App beim nächsten Öffnen eine Aufwachzeit aus deinen Bewegungsdaten
+    vorschlagen. Der Vorschlag öffnet das Formular zum Prüfen und Speichern; aus Bewegung allein wird nichts
+    gespeichert.</p>
     <p>All diese Berechnung läuft auf deinem Gerät. Diese Erklärung beschreibt, was die App speichert, was das
     Gerät verlässt und was wir damit tun — nämlich nichts, weil wir deine Daten nie erhalten.</p>
     <p>Die App gibt es auf Deutsch, Englisch (USA und UK) und Französisch; in den Einstellungen wechselst du
@@ -344,7 +358,9 @@
     <ul>
       <li>Keine Analyse-, Telemetrie-, Absturzberichts- oder Werbe-SDKs.</li>
       <li>Keine Werbe-ID (IDFA) und kein geräte- oder websiteübergreifendes Tracking.</li>
-      <li>Kein Zugriff auf HealthKit, Standort, Kontakte, Fotos, Mikrofon oder Kamera.</li>
+      <li>Kein Zugriff auf HealthKit, Standort, Kontakte, Fotos, Mikrofon oder Kamera. Wenn du den optionalen
+      Aufwachzeit-Vorschlag aktivierst, werden Bewegungsaktivitäten nur auf deinem Gerät gelesen; es werden
+      keine rohen Beschleunigungsdaten gespeichert und die App wacht dafür nicht im Hintergrund auf.</li>
       <li>Keine Bibliotheken von Drittanbietern — keine einzige ist in der App enthalten.</li>
     </ul>
 
@@ -375,6 +391,11 @@
             <em>Stopp</em>. Sonst nichts — kein Faktor, keine Energie, keine Notiz. Das liegt in einem kleinen
             Speicher, den sich App und eigenes Widget auf demselben Gerät teilen, und wird mit der nächsten
             erfassten Nacht ersetzt.</td>
+          </tr>
+          <tr>
+            <td>Vorschlag für die Aufwachzeit</td>
+            <td>Wenn aktiviert: die Zeit einer Bewegung nach einer langen Ruhephase. Standardmäßig aus; der
+            Wert füllt nur das Formular vor und wird beim Speichern der Nacht verworfen.</td>
           </tr>
         </tbody>
       </table>
@@ -496,7 +517,7 @@
     künftige Version eine optionale iCloud-Synchronisierung einführt —, wird diese Seite aktualisiert und das
     Datum oben angepasst; wesentliche Änderungen stehen zusätzlich in den Versionshinweisen der App. Wenn du
     die App nach einer Aktualisierung weiter nutzt, gilt die geänderte Erklärung. Diese Fassung beschreibt
-    SleepHabit 1.0.6.</p>
+    SleepHabit 1.1.</p>
 
     <h2>13. Kontakt</h2>
     <p>Fragen zu dieser Erklärung oder zum Umgang der App mit Daten:</p>
@@ -521,6 +542,10 @@
     <p>Il y a aussi un widget pour l'écran d'accueil : touchez <em>Démarrer</em> au coucher et <em>Arrêter</em>
     au réveil, et ces deux heures sont notées — vous n'avez rien à retenir. À la prochaine ouverture, l'app en
     fait une nuit normale : mêmes données, même endroit.</p>
+    <p>Si vous activez <em>Suggérer l'heure de réveil à partir des mouvements</em> dans les réglages et oubliez
+    de toucher <em>Arrêter</em>, l'app peut suggérer une heure de réveil d'après vos données de mouvement à la
+    prochaine ouverture. La suggestion ouvre le formulaire pour vérification et enregistrement ; rien n'est
+    enregistré à partir des seuls mouvements.</p>
     <p>Tous ces calculs se font sur votre appareil. Cette politique explique ce que l'app enregistre, ce qui
     quitte l'appareil et ce que nous en faisons — c'est-à-dire rien, puisque nous ne recevons jamais vos
     données.</p>
@@ -536,7 +561,10 @@
     <ul>
       <li>Aucun SDK d'analyse, de télémétrie, de rapport de plantage ou de publicité.</li>
       <li>Aucun identifiant publicitaire (IDFA) et aucun pistage entre applis ou sites.</li>
-      <li>Aucun accès à HealthKit, à la localisation, aux contacts, aux photos, au micro ou à l'appareil photo.</li>
+      <li>Aucun accès à HealthKit, à la localisation, aux contacts, aux photos, au micro ou à l'appareil photo.
+      Si vous activez la suggestion facultative de réveil, l'activité de mouvement iOS n'est lue que sur votre
+      appareil : aucune donnée brute d'accéléromètre n'est enregistrée et l'app ne se réveille pas en
+      arrière-plan pour la collecter.</li>
       <li>Aucune bibliothèque tierce : pas une seule n'est intégrée à l'app.</li>
     </ul>
 
@@ -568,6 +596,11 @@
             <em>Arrêter</em>. Rien d'autre — ni facteur, ni énergie, ni note. Cela vit dans un petit espace que
             l'app et son propre widget partagent sur le même appareil, et c'est remplacé par la nuit suivante
             que vous notez.</td>
+          </tr>
+          <tr>
+            <td>Suggestion d'heure de réveil</td>
+            <td>Si activée : l'heure d'un mouvement après une longue période d'immobilité. Désactivée par défaut,
+            elle ne préremplit que le formulaire et est abandonnée quand vous enregistrez la nuit.</td>
           </tr>
         </tbody>
       </table>
@@ -690,7 +723,7 @@
     version future ajoute une synchronisation iCloud facultative — cette page sera mise à jour et la date en
     haut changera, les changements importants étant signalés dans les notes de version de l'app. Continuer à
     utiliser l'app après une mise à jour vaut acceptation de la politique révisée. Cette version décrit
-    SleepHabit 1.0.6.</p>
+    SleepHabit 1.1.</p>
 
     <h2>13. Contact</h2>
     <p>Questions sur cette politique ou sur la façon dont l'app traite les données :</p>
