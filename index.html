@@ -189,6 +189,15 @@
             buckets. Sleep sessions also store absolute start/end times, the IANA time zone, the source (manual, widget or motion candidate) and an explicit nap flag; night summaries are derived from them. Backups use schema v4 and include those sessions.</td>
           </tr>
           <tr>
+            <td>Shift rota</td>
+            <td>The shift calendar you import (.ics) or generate from a preset: one entry per day with a
+            start, an end, a shift type (day, swing, night or off) and a manual/template marker, plus the
+            recovery windows derived from it. Import happens on device, needs no permission and never
+            touches your calendar app. Backups (schema v4) include it. A roster that starts in the future
+            still plans a normal night from your wake time until the first shift.</td>
+            <td>Stored on this device only. Never uploaded.</td>
+          </tr>
+          <tr>
             <td>App settings</td>
             <td>Whether you finished onboarding, whether the daily reminder is on and at what time, the
             language you picked in Settings, whether you use the standard or night-shift schedule and shift pattern, and a
@@ -378,6 +387,15 @@
             <td>Nächte</td>
             <td>Datum der Nacht, Einschlafzeit, Aufwachzeit, Anzahl der nächtlichen Aufwachen, Energie 1–5,
             eine optionale Notiz (bis 280 Zeichen) und die gewählten Faktoren mit Tageszeit. Schlaf-Einheiten speichern außerdem absolute Start-/Endzeiten, die IANA-Zeitzone, die Quelle (manuell, Widget oder Bewegungsvorschlag) und eine ausdrückliche Nickerchen-Kennzeichnung; Nacht-Zusammenfassungen werden daraus abgeleitet. Sicherungen nutzen Schema v4 und enthalten diese Einheiten.</td>
+          </tr>
+          <tr>
+            <td>Schichtplan</td>
+            <td>Der Schichtkalender, den du importierst (.ics) oder aus einer Vorlage erzeugst: ein Eintrag
+            pro Tag mit Beginn, Ende, Schichtart (Tag, Spät, Nacht oder frei) und manuell/Vorlage-Markierung,
+            dazu die daraus abgeleiteten Erholungsfenster. Der Import passiert auf dem Gerät, braucht keine
+            Berechtigung und berührt niemals deine Kalender-App. Sicherungen (Schema v4) enthalten ihn. Ein
+            Plan, der in der Zukunft beginnt, plant bis zur ersten Schicht eine normale Nacht aus deiner Aufwachzeit.</td>
+            <td>Nur auf diesem Gerät gespeichert. Wird nie hochgeladen.</td>
           </tr>
           <tr>
             <td>App-Einstellungen</td>
@@ -582,7 +600,17 @@
             <td>Nuits</td>
             <td>Date de la nuit, heure du coucher, heure du lever, nombre de réveils, énergie de 1 à 5, une
             note facultative (280 caractères au plus) et les facteurs choisis avec leur moment de la
-            journée. Les séances de sommeil enregistrent aussi les heures de début/fin absolues, le fuseau IANA, la source (manuelle, widget ou estimation par mouvement) et un marqueur de sieste explicite ; les résumés de nuit en sont dérivés. Les sauvegardes utilisent le schéma v2 et contiennent ces séances.</td>
+            journée. Les séances de sommeil enregistrent aussi les heures de début/fin absolues, le fuseau IANA, la source (manuelle, widget ou estimation par mouvement) et un marqueur de sieste explicite ; les résumés de nuit en sont dérivés. Les sauvegardes utilisent le schéma v4 et contiennent ces séances.</td>
+          </tr>
+          <tr>
+            <td>Planning des postes</td>
+            <td>Le calendrier des postes que vous importez (.ics) ou générez depuis un modèle : une entrée
+            par jour avec début, fin, type de poste (jour, soir, nuit ou repos) et un marqueur manuel/modèle,
+            ainsi que les fenêtres de récupération qui en découlent. L’import se fait sur l’appareil, sans
+            permission, et ne touche jamais votre application Calendrier. Les sauvegardes (schéma v4) le
+            contiennent. Un planning qui commence dans le futur planifie une nuit normale à partir de votre
+            heure de réveil jusqu’au premier poste.</td>
+            <td>Stocké uniquement sur cet appareil. Jamais téléversé.</td>
           </tr>
           <tr>
             <td>Réglages de l'app</td>
@@ -627,7 +655,7 @@
           </tr>
           <tr>
             <td>Vous touchez <em>Exporter la sauvegarde</em></td>
-            <td>Un fichier JSON (schéma v2) contenant toutes vos nuits et séances de sommeil, que la feuille de partage du système remet à la
+            <td>Un fichier JSON (schéma v4) contenant toutes vos nuits et séances de sommeil, que la feuille de partage du système remet à la
             destination que vous choisissez (Fichiers, AirDrop, Mail, etc.).</td>
             <td>L'app ou le service que vous choisissez. Nous n'y participons pas et ne recevons rien.</td>
           </tr>
